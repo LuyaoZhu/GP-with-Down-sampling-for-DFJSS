@@ -1,9 +1,6 @@
 # Genetic Programming with Adaptive Simulation Down-sampling for Dynamic Flexible Job Shop Scheduling
 
-This repository provides the open-source Java implementation of Genetic Programming (GP) with adaptive simulation down-sampling for Dynamic Flexible Job Shop Scheduling (DFJSS), including the proposed **Two-Stage Iterative Down-Sampling (TS-IDS)** method.
-
-The project is developed upon the Java ECJ evolutionary computation framework and designed to reduce computational overhead during fitness evaluation while preserving the generalization capability of evolved dispatching rules.
-
+This repository provides the open-source Java implementation of Genetic Programming (GP) with adaptive simulation down-sampling for Dynamic Flexible Job Shop Scheduling (DFJSS), including the proposed method and simulation.
 ---
 
 ### Prerequisites & Setup
