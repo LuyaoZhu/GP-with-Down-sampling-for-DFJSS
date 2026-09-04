@@ -1,0 +1,1 @@
+Run,Generation,SeqRuleSize,SeqRuleUniqueTerminals,RoutRuleSize,RoutRuleUniqueTerminals,OrdRuleSize,OrdRuleUniqueTerminals,Obj,TrainFitness,TestFitness,TrainTime,AveSeqRulesize,AveRouRuleSize,AveOrdRuleSize,AveRuleSize,SumTrainTime
